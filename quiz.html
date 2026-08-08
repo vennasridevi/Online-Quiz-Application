@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <div class="quiz-header">
+
+            <h2>Online Quiz</h2>
+
+            <div class="timer">
+                Time:
+                <span id="timer">10:00</span>
+            </div>
+
+        </div>
+
+        <div class="user-info">
+            Welcome, <span id="displayUsername"></span>
+        </div>
+
+        <div class="question-info">
+
+            <span id="questionNumber">
+                Question 1 of 10
+            </span>
+
+            <span id="currentScore">
+                Score: 0
+            </span>
+
+        </div>
+
+        <h2 id="question">
+            Question will appear here
+        </h2>
+
+        <div id="options"></div>
+
+        <div class="buttons">
+
+            <button
+                id="previousBtn"
+                onclick="previousQuestion()">
+                Previous
+            </button>
+
+            <button
+                id="nextBtn"
+                onclick="nextQuestion()">
+                Next
+            </button>
+
+            <button
+                id="submitBtn"
+                onclick="submitQuiz()">
+                Submit Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
